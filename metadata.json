@@ -1,0 +1,8 @@
+{
+  "name": "Remix: CineMatch",
+  "description": "A luxury, cinematic movie recommendation system with personalized hybrid suggestions, watchlist, star ratings, and a glassmorphic theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
